@@ -36,28 +36,28 @@ const Navbar: React.FC = () => {
         </h1>
         <ul className="flex gap-16 max-lg:hidden">
           <li>
-            <Link
+            <a
               href="/#about"
               className="font-['DM_Sans'] text-[1.8rem] leading-[2.3rem] text-white hover:tracking-wide transition-[tracking] duration-300 ease-linear"
             >
               About Me
-            </Link>
+            </a>
           </li>
           <li>
-            <Link
+            <a
               href="/#skills"
               className="font-['DM_Sans'] text-[1.8rem] leading-[2.3rem] text-white hover:tracking-wide transition-[tracking] duration-300 ease-linear"
             >
               Skills
-            </Link>
+            </a>
           </li>
           <li>
-            <Link
+            <a
               href="/#contact"
               className="font-['DM_Sans'] text-[1.8rem] leading-[2.3rem] text-white hover:tracking-wide transition-[tracking] duration-300 ease-linear"
             >
               Contact Me
-            </Link>
+            </a>
           </li>
         </ul>
         {/* MOBILE NAV */}
