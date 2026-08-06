@@ -5,7 +5,6 @@ import { useInView, motion } from "framer-motion";
 import contactme from "@/app/actions/contactme";
 import useForm from "@/hooks/useForm";
 import { showToast } from "nextjs-toast-notify";
-import { error } from "console";
 
 export interface submittedSchema {
   firstName: string;

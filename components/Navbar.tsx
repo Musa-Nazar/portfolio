@@ -20,7 +20,6 @@ const Navbar: React.FC = () => {
       } else {
         setIsPageScrolled(false);
       }
-      console.log(isPageScrolled);
     };
     window.addEventListener("scroll", handleNavbarState);
     return () => window.removeEventListener("scroll", handleNavbarState);
