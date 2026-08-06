@@ -1,0 +1,16 @@
+/* Software Development */
+
+position: absolute;
+width: 229px;
+height: 94px;
+left: 50px;
+top: 111px;
+
+font-family: 'DM Sans';
+font-style: normal;
+font-weight: 500;
+font-size: 36px;
+line-height: 47px;
+
+color: #535353;
+
